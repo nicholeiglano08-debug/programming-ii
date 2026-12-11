@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Student Academic Dashboard" />
+    <title>Student Academic Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="dashboard">
+      <div class="container header-inner">
+        <a class="brand" href="#dashboard">Campus<span>Hub</span></a>
+
+        <nav>
+          <a href="#dashboard">Dashboard</a>
+          <a href="#subjects">Subjects</a>
+          <a href="#schedule">Class Schedule</a>
+          <a href="#announcements">Announcements</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="welcome">
+        <div>
+          <p class="eyebrow">STUDENT PORTAL / ACADEMIC YEAR 2026–2027</p>
+          <h1>Student Academic Dashboard</h1>
+          <p class="muted">Welcome back! Here is your academic overview.</p>
+        </div>
+        <div class="term-pill">PRELIM · 1ST SEMESTER</div>
+      </section>
+
+      <!-- STUDENT INFORMATION -->
+      <section class="student-panel">
+        <div class="avatar">AJ</div>
+
+        <div class="student-details">
+          <p class="eyebrow">STUDENT INFORMATION</p>
+          <h2>Alex Johnson</h2>
+          <p>BS Information Technology · First Year</p>
+        </div>
+
+        <div class="student-meta">
+          <div>
+            <span>Section</span>
+            <strong>BSIT-IA</strong>
+          </div>
+          <div>
+            <span>Academic Year</span>
+            <strong>2026–2027</strong>
+          </div>
+          <div>
+            <span>Semester</span>
+            <strong>1st Semester</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACADEMIC OVERVIEW -->
+      <section class="section-block">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">AT A GLANCE</p>
+            <h2>Academic Overview</h2>
+          </div>
+        </div>
+
+        <div class="summary-grid">
+          <article class="summary-card">
+            <span class="card-icon">▤</span>
+            <p>Total Enrolled Subjects</p>
+            <strong>5</strong>
+            <small>Current semester</small>
+          </article>
+
+          <article class="summary-card">
+            <span class="card-icon">◷</span>
+            <p>Total Academic Units</p>
+            <strong>15</strong>
+            <small>Enrolled units</small>
+          </article>
+
+          <article class="summary-card">
+            <span class="card-icon">✓</span>
+            <p>Pending Activities</p>
+            <strong>2</strong>
+            <small>Needs attention</small>
+          </article>
+
+          <article class="summary-card">
+            <span class="card-icon">★</span>
+            <p>Completed Activities</p>
+            <strong>4</strong>
+            <small>Good progress</small>
+          </article>
+        </div>
+      </section>
+
+      <!-- ENROLLED SUBJECTS -->
+      <section class="section-block" id="subjects">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">YOUR CLASSES</p>
+            <h2>Enrolled Subjects</h2>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Subject Code</th>
+                <th>Subject Description</th>
+                <th>Instructor</th>
+                <th>Units</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>PROG 2</td>
+                <td>Programming II</td>
+                <td>Mr. Santos</td>
+                <td>3</td>
+              </tr>
+
+              <tr>
+                <td>HCI 1</td>
+                <td>Human-Computer Interaction</td>
+                <td>Ms. Reyes</td>
+                <td>3</td>
+              </tr>
+
+              <tr>
+                <td>GE 2</td>
+                <td>Readings in Philippine History</td>
+                <td>Mr. Cruz</td>
+                <td>3</td>
+              </tr>
+
+              <tr>
+                <td>MATH 1</td>
+                <td>Mathematics in the Modern World</td>
+                <td>Ms. Garcia</td>
+                <td>3</td>
+              </tr>
+
+              <tr>
+                <td>PATHFIT 1</td>
+                <td>Physical Activities Toward Health and Fitness</td>
+                <td>Coach Dela Cruz</td>
+                <td>3</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- WEEKLY CLASS SCHEDULE -->
+      <section class="section-block" id="schedule">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">PLAN YOUR WEEK</p>
+            <h2>Weekly Class Schedule</h2>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Subject</th>
+                <th>Time</th>
+                <th>Room</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Monday</td>
+                <td>Programming II</td>
+                <td>8:00 AM – 10:00 AM</td>
+                <td>Computer Lab 1</td>
+              </tr>
+
+              <tr>
+                <td>Tuesday</td>
+                <td>Mathematics in the Modern World</td>
+                <td>9:00 AM – 11:00 AM</td>
+                <td>Room 204</td>
+              </tr>
+
+              <tr>
+                <td>Wednesday</td>
+                <td>Human-Computer Interaction</td>
+                <td>1:00 PM – 3:00 PM</td>
+                <td>Computer Lab 2</td>
+              </tr>
+
+              <tr>
+                <td>Thursday</td>
+                <td>Readings in Philippine History</td>
+                <td>10:00 AM – 12:00 PM</td>
+                <td>Room 105</td>
+              </tr>
+
+              <tr>
+                <td>Friday</td>
+                <td>PATHFIT 1</td>
+                <td>7:00 AM – 9:00 AM</td>
+                <td>Activity Area</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="two-column">
+        <!-- ANNOUNCEMENTS -->
+        <section class="section-block" id="announcements">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">LATEST UPDATES</p>
+              <h2>Announcements</h2>
+            </div>
+          </div>
+
+          <div class="announcement-list">
+            <article class="notice">
+              <span class="notice-date">DEC 15</span>
+              <div>
+                <h3>Upcoming Prelim Examination</h3>
+                <p>Review your notes and check the examination schedule.</p>
+              </div>
+            </article>
+
+            <article class="notice">
+              <span class="notice-date">DEC 12</span>
+              <div>
+                <h3>Laboratory Activity Submission</h3>
+                <p>Submit your Programming II activity through GitHub.</p>
+              </div>
+            </article>
+
+            <article class="notice">
+              <span class="notice-date">DEC 11</span>
+              <div>
+                <h3>Class Schedule Update</h3>
+                <p>Always check your class group for schedule changes.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ACADEMIC TASK REMINDERS -->
+        <section class="section-block">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">STAY ON TRACK</p>
+              <h2>Academic Task Reminders</h2>
+            </div>
+          </div>
+
+          <div class="task-list">
+            <article class="task">
+              <div>
+                <h3>Programming II Activity</h3>
+                <p>Prepare and push your files to GitHub.</p>
+              </div>
+              <span class="status pending">Pending</span>
+            </article>
+
+            <article class="task">
+              <div>
+                <h3>Mathematics Assignment</h3>
+                <p>Review and submit your answers.</p>
+              </div>
+              <span class="status completed">Completed</span>
+            </article>
+
+            <article class="task">
+              <div>
+                <h3>Reading Assignment</h3>
+                <p>Finish the assigned reading activity.</p>
+              </div>
+              <span class="status pending">Pending</span>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>CampusHub</strong>
+          <p>Programming II · Academic Year 2026–2027</p>
+        </div>
+
+        <p>Developed by Alex Johnson · BSIT-IA</p>
+      </div>
+    </footer>
+  </body>
+</html>
